@@ -229,7 +229,7 @@ function Dashboard({ tasks, onNavigate, onPickTask }: { tasks: Task[]; onNavigat
   const stats = getStats(tasks);
   return (
     <div className="space-y-7">
-      <SectionHeader title="工作台 Dashboard" desc="实时查看内容生产、质检和平台投放任务的运营概览。" action={<button onClick={() => onNavigate("create")} className="primary-btn">新建内容任务</button>} />
+      <SectionHeader title="AIGC营销中台" desc="实时查看内容生产、质检和平台投放任务的运营概览。" action={<button onClick={() => onNavigate("create")} className="primary-btn">新建内容任务</button>} />
       <div className="grid grid-cols-4 gap-5">
         <Metric title="今日生成数" value={stats.todayGenerated} tone="blue" />
         <Metric title="待质检数" value={stats.pendingQuality} tone="amber" />

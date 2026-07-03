@@ -2,6 +2,7 @@
 
 ## 2026-07-03
 
+- 将首页红框区域标题从“工作台 Dashboard”调整为“AIGC营销中台”，不改动其他业务逻辑。
 - 检查 Vercel 部署准备情况，确认 `package.json` 已包含 `build` 脚本且 `npm run build` 构建通过。
 - 新增 `vercel.json`，为 React/Vite 单页应用配置路径重写到 `index.html`。
 - 同步更新 README.md 和 PRD.md 中的 Vercel 部署与构建产物说明。
